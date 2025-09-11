@@ -115,3 +115,22 @@ php artisan serve
 php artisan route:list
 ```
 
+## Debug
+
+### Debug Oficial Laravel
+
+```sh
+composer require laravel/telescope --dev
+php artisan telescope:install
+
+```
+
+```sh
+Acesse em http://localhost:8000/telescope
+```
+
+### Debug Visual
+
+```sh
+composer require barryvdh/laravel-debugbar --dev
+```
