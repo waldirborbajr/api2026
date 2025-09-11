@@ -114,3 +114,4 @@ php artisan serve
 ```sh
 php artisan route:list
 ```
+
