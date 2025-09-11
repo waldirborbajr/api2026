@@ -112,6 +112,98 @@ return [
             // 'trust_server_certificate' => env('DB_TRUST_SERVER_CERTIFICATE', 'false'),
         ],
 
+        'omni_db' => [
+            'driver' => 'mysql',
+            'url' => env('DATABASE_URL'),
+            'host' => env('DB_HOST_OMNI_DB', '127.0.0.1'),
+            'port' => env('DB_PORT_OMNI_DB', '3306'),
+            'database' => env('DB_DATABASE_OMNI_DB', 'forge'),
+            'username' => env('DB_USERNAME_OMNI_DB', 'forge'),
+            'password' => env('DB_PASSWORD_OMNI_DB', ''),
+            'unix_socket' => env('DB_SOCKET', ''),
+            'charset' => 'utf8mb4',
+            'collation' => 'utf8mb4_unicode_ci',
+            'prefix' => '',
+            'prefix_indexes' => true,
+            'strict' => true,
+            'engine' => null,
+            'options' => extension_loaded('pdo_mysql') ? array_filter([
+                PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+            ]) : [],
+        ],
+        
+        'firebird' => [
+            'driver'   => 'firebird',
+            'host'     => env('DB_HOST', 'localhost'),
+            'database' => env('DB_DATABASE', '/storage/firebird/APPLICATION.FDB'),
+            'username' => env('DB_USERNAME', 'sysdba'),
+            'password' => env('DB_PASSWORD', 'masterkey'),
+            'charset'  => env('DB_CHARSET', 'WIN1252'),
+            'version'  => env('DB_VERSION', '2.5')
+        ],
+
+        'firebird_londrina' => [
+            'driver'   => 'firebird',
+            'host'     => env('DB_HOST_LONDRINA', 'localhost'),
+            'database' => env('DB_DATABASE_LONDRINA', '/storage/firebird/APPLICATION.FDB'),
+            'username' => env('DB_USERNAME', 'sysdba'),
+            'password' => env('DB_PASSWORD', 'masterkey'),
+            'charset'  => env('DB_CHARSET', 'WIN1252'),
+            'version'  => env('DB_VERSION', '2.5')
+        ],
+
+        'firebird_natal' => [
+            'driver'   => 'firebird',
+            'host'     => env('DB_HOST_NATAL', 'localhost'),
+            'database' => env('DB_DATABASE_NATAL', '/storage/firebird/APPLICATION.FDB'),
+            'username' => env('DB_USERNAME', 'sysdba'),
+            'password' => env('DB_PASSWORD', 'masterkey'),
+            'charset'  => env('DB_CHARSET', 'WIN1252'),
+            'version'  => env('DB_VERSION', '2.5')
+        ],
+
+        'firebird_recife' => [
+            'driver'   => 'firebird',
+            'host'     => env('DB_HOST_RECIFE', 'localhost'),
+            'database' => env('DB_DATABASE_RECIFE', '/storage/firebird/APPLICATION.FDB'),
+            'username' => env('DB_USERNAME', 'sysdba'),
+            'password' => env('DB_PASSWORD', 'masterkey'),
+            'charset'  => env('DB_CHARSET', 'WIN1252'),
+            'version'  => env('DB_VERSION', '2.5')
+        ],
+
+        'firebird_aracaju' => [
+            'driver'   => 'firebird',
+            'host'     => env('DB_HOST_ARACAJU', 'localhost'),
+            'database' => env('DB_DATABASE_ARACAJU', '/storage/firebird/APPLICATION.FDB'),
+            'username' => env('DB_USERNAME', 'sysdba'),
+            'password' => env('DB_PASSWORD', 'masterkey'),
+            'charset'  => env('DB_CHARSET', 'WIN1252'),
+            'version'  => env('DB_VERSION', '2.5')
+        ],
+
+        'PRE_ATENDIMENTO' => [
+            'driver'   => 'mysql',
+            'host'     => env('DB_HOST_PA'),
+            'database' => env('DB_DATABASE_PA'),
+            'username' => env('DB_USERNAME_PA'),
+            'password' => env('DB_PASSWORD_PA'),
+            'charset'  => 'utf8mb4',
+            'port' => env('DB_PORT_PA'),
+            'version'  => env('DB_VERSION', '2.5')
+        ],
+
+        'KBB' => [
+            'driver'   => 'mysql',
+            'host'     => env('DB_HOST_KBB'),
+            'database' => env('DB_DATABASE_KBB'),
+            'username' => env('DB_USERNAME_KBB'),
+            'password' => env('DB_PASSWORD_KBB'),
+            'charset'  => 'utf8mb4',
+            'port' => env('DB_PORT_KBB'),
+            'version'  => env('DB_VERSION', '2.5')
+        ],
+
     ],
 
     /*
