@@ -1,0 +1,13 @@
+services:
+  php-server:
+    build:
+      context: "./Docker"
+      dockerfile: Dockerfile
+    image: docker-firebird
+    volumes:
+      - ./:/var/www/html
+      - ./docker/apache2.conf:/etc/apache2/apache2.conf
+      - ./docker/000-default.conf:/etc/apache2/sites-available/000-default.conf
+      - ./docker/default-ssl.conf:/etc/apache2/sites-available/default-ssl.conf
+    ports:
+      - "9005:80"

@@ -28,9 +28,6 @@ class LoginController extends Controller
             $ip = $request->ip();
             $ip = substr($ip, 0, 9);
 
-             dd($ip);
-             Debugbar::info($ip);
-
             $database = ConfigContext::getDatabaseByIp($ip);
             DB::setDefaultConnection($database);
 
@@ -109,7 +106,6 @@ class LoginController extends Controller
     public function refreshNovoTokenLojaSelecionada($idFuncionario, $idShip)
     {
 
-
         $dataUser = null;
 
         $user = (object) Auth::guard('api')->user();
@@ -149,8 +145,12 @@ class LoginController extends Controller
     public function info(Request $request)
     {
 
+        dd($ip);
+        
         $ip = $request->ip();
         $ip = substr($ip, 0, 9);
+
+
 
         $data = null;
 

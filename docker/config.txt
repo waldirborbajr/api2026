@@ -1,0 +1,35 @@
+docker-compose up --build --force-recreate
+
+
+cd /etc/apache2/
+
+nano apache2.conf
+
+<Directory /var/www/html/public>
+    Options Indexes FollowSymLinks
+    AllowOverride All
+    Require all granted
+</Directory>
+
+
+cd /etc/apache2/sites-available
+nano 000-default.conf
+DocumentRoot /var/www/html/public
+<Directory "/var/www/html/public">
+    Options Indexes FollowSymLinks Includes ExecCGI
+    AllowOverride All
+    Require all granted
+</Directory>
+
+
+cd /etc/apache2/sites-available
+nano default-ssl.conf
+DocumentRoot /var/www/html/public
+<Directory "/var/www/html/public">
+    Options Indexes FollowSymLinks Includes ExecCGI
+    AllowOverride All
+    Require all granted
+</Directory>
+
+
+RUN a2enmod rewrite && service apache2 restart
